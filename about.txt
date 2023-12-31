@@ -1,5 +1,5 @@
 1:HL["/_next/static/css/126d6495f6e7447b.css",{"as":"style"}]
-0:["89NIRI42MUrXeGVsQLiHa",[[["",{"children":["about",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/126d6495f6e7447b.css","precedence":"next"}]],"$L3"]]]]
+0:["Mdmxto86MyM5O0S1ak812",[[["",{"children":["about",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/126d6495f6e7447b.css","precedence":"next"}]],"$L3"]]]]
 4:I{"id":5690,"chunks":["685:static/chunks/685-a962bacdd58458b8.js","170:static/chunks/170-42ecf3478338f7ca.js","185:static/chunks/app/layout-d9372288c91038c2.js"],"name":"","async":false}
 5:I{"id":7767,"chunks":["272:static/chunks/webpack-630564dec31eb4ff.js","971:static/chunks/fd9d1056-6c9ebe93def5e604.js","596:static/chunks/596-ade7fe29f22605b4.js"],"name":"default","async":false}
 6:I{"id":2247,"chunks":["222:static/chunks/222-26e9378c7a87d6d3.js","601:static/chunks/app/error-d42ce168979b0f67.js"],"name":"","async":false}
